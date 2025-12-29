@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ブロック崩し</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <h1>ブロック崩し</h1>
+        <div class="stats">
+          <div>スコア: <span id="score">0</span></div>
+          <div>残りライフ: <span id="lives">3</span></div>
+          <div>レベル: <span id="level">1</span></div>
+        </div>
+      </header>
+
+      <section class="game">
+        <canvas id="gameCanvas" width="720" height="520"></canvas>
+        <div class="panel">
+          <p>操作: ← → または A/D でパドル移動、スペースでスタート/再開。</p>
+          <button id="restartButton" type="button">最初からやり直す</button>
+        </div>
+      </section>
+
+      <div class="overlay" id="overlay" aria-live="polite">
+        <div class="overlay__content">
+          <h2 id="overlayTitle">スペースでスタート</h2>
+          <p id="overlayMessage">ブロックをすべて壊そう！</p>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
