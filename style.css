@@ -1,0 +1,121 @@
+:root {
+  color-scheme: light;
+  font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
+  background: #0f111a;
+  color: #f5f5f5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, #1f2233, #0c0d14 60%);
+}
+
+.app {
+  width: min(900px, 95vw);
+  display: grid;
+  gap: 16px;
+}
+
+.app__header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.app__header h1 {
+  margin: 0;
+  font-size: 32px;
+  letter-spacing: 0.04em;
+}
+
+.stats {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 15px;
+  color: #cdd0ff;
+}
+
+.game {
+  position: relative;
+  display: grid;
+  gap: 12px;
+  justify-items: center;
+}
+
+canvas {
+  border-radius: 16px;
+  background: #101321;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.45);
+}
+
+.panel {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+  color: #b7bcea;
+  font-size: 14px;
+}
+
+.panel button {
+  border: none;
+  border-radius: 999px;
+  background: #5a6cff;
+  color: #fff;
+  padding: 10px 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.panel button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 12px rgba(90, 108, 255, 0.35);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(6, 8, 18, 0.72);
+  border-radius: 16px;
+  text-align: center;
+  padding: 24px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.overlay.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.overlay__content {
+  background: rgba(15, 17, 26, 0.9);
+  border: 1px solid rgba(90, 108, 255, 0.4);
+  border-radius: 14px;
+  padding: 20px 24px;
+}
+
+.overlay__content h2 {
+  margin: 0 0 8px;
+  font-size: 24px;
+  color: #fff;
+}
+
+.overlay__content p {
+  margin: 0;
+  color: #cdd0ff;
+}
